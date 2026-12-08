@@ -1,5 +1,37 @@
 [
   {
+    "slug": "wincon",
+    "title": "WinCON",
+    "summary": "A fast, serverless app for sending files peer to peer or over your local network, with end-to-end encryption and no accounts, cloud storage or speed limits.",
+    "tags": [
+      "Node.js",
+      "React",
+      "P2P",
+      "E2E encryption"
+    ],
+    "filters": [
+      "network",
+      "systems"
+    ],
+    "details": [
+      "Connects over the internet or LAN with a topic code or QR code, using Noise end-to-end encryption",
+      "Sends files in 64 KB chunks, checks each one with a BLAKE2b hash, and supports pause and resume",
+      "Creates an instant share link and QR code so phones on the same Wi-Fi can download without installing anything",
+      "Pairs trusted devices, finds nearby devices automatically and supports a self-hosted relay for strict networks"
+    ],
+    "link": "https://github.com/cd-galib/WinCON",
+    "bn": {
+      "title": "WinCON",
+      "summary": "একটি দ্রুত, সার্ভারবিহীন অ্যাপ, যা পিয়ার-টু-পিয়ার বা লোকাল নেটওয়ার্কে ফাইল পাঠায়। এতে এন্ড-টু-এন্ড এনক্রিপশন আছে এবং কোনো অ্যাকাউন্ট, ক্লাউড স্টোরেজ বা গতির সীমা নেই।",
+      "details": [
+        "ইন্টারনেট বা LAN-এ টপিক কোড বা QR কোডের মাধ্যমে সংযোগ হয়, Noise এন্ড-টু-এন্ড এনক্রিপশনসহ",
+        "ফাইল ৬৪ KB খণ্ডে পাঠায়, প্রতিটি খণ্ড BLAKE2b হ্যাশ দিয়ে যাচাই করে এবং পজ ও রিজিউম করা যায়",
+        "তাৎক্ষণিক শেয়ার লিংক ও QR কোড তৈরি হয়, ফলে একই Wi-Fi-এর ফোন কিছু ইনস্টল না করেই ডাউনলোড করতে পারে",
+        "বিশ্বস্ত ডিভাইস পেয়ার করা যায়, আশপাশের ডিভাইস নিজে থেকে খুঁজে পায় এবং কঠিন নেটওয়ার্কের জন্য নিজস্ব রিলে সাপোর্ট করে"
+      ]
+    }
+  },
+  {
     "slug": "phino",
     "title": "Phino",
     "summary": "A Flutter app that shares files between nearby Android phones over Wi-Fi, with no internet connection needed.",
@@ -17,7 +49,7 @@
       "Sends files directly between phones",
       "Built as an open source project"
     ],
-    "link": "https://github.com/with-galib/Phino",
+    "link": "https://github.com/cd-galib/Phino",
     "bn": {
       "title": "Phino",
       "summary": "Flutter-এ তৈরি একটি অ্যাপ, যা ইন্টারনেট ছাড়াই Wi-Fi-এর মাধ্যমে কাছের Android ফোনগুলোর মধ্যে ফাইল শেয়ার করে।",

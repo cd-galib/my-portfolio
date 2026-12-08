@@ -34,7 +34,7 @@ Edit `backend/data/projects.json` to change your projects. Messages are appended
 ```bash
 git init && git add . && git commit -m "Initial portfolio"
 git branch -M main
-git remote add origin https://github.com/with-galib/portfolio.git
+git remote add origin https://github.com/cd-galib/portfolio.git
 git push -u origin main
 ```
 
@@ -45,7 +45,7 @@ git push -u origin main
 **Option B: frontend on GitHub Pages, backend elsewhere.**
 1. In the repo settings, set Pages source to **GitHub Actions**. The workflow in `.github/workflows/pages.yml` publishes `frontend/` on every push.
 2. Deploy the backend as in option A.
-3. Put the backend URL in `frontend/config.js` (`API_BASE`) and set `ALLOWED_ORIGINS` on the backend to your Pages origin, for example `https://with-galib.github.io`.
+3. Put the backend URL in `frontend/config.js` (`API_BASE`) and set `ALLOWED_ORIGINS` on the backend to your Pages origin, for example `https://cd-galib.github.io`.
 
 Without a backend the page still works; only the contact form needs it.
 
