@@ -1,4 +1,4 @@
-# My Portfolio
+# Galib's portfolio
 
 An interactive, responsive portfolio with a small Node.js backend.
 
@@ -37,7 +37,7 @@ git branch -M main
 git remote add origin https://github.com/with-galib/portfolio.git
 git push -u origin main
 ```
-//
+
 ## Deploy
 
 **Option A: everything on one server (simplest).** Build the Docker image from the repo root (`docker build -f backend/Dockerfile -t portfolio .`) and run it on Render, Railway, Fly.io or any VPS. Set `ADMIN_TOKEN` and `TRUST_PROXY=1`. Mount a persistent disk at `backend/data` so messages survive restarts.
@@ -53,4 +53,7 @@ Without a backend the page still works; only the contact form needs it.
 
 - Storage is a JSON lines file, which is fine for a portfolio. If you expect real volume, swap the two file reads and writes in `backend/src/app.js` for a database.
 - The Content-Security-Policy is strict: no inline scripts or styles, so add new code as files under `frontend/js` and `frontend/css`.
-- To add a page, copy an existing one, add a link in each page's nav and give it a `aria-current="page"` on its own link.
+- The home page has no menu: its tiles open the other pages, which show the menu at the top right. To add a page, copy an existing one, add a tile on `index.html` and a link in the `nav.links` of every inner page.
+- Text is translated in `frontend/js/i18n.js` (English and Bangla). Give new text a `data-i18n="key"` and add the key for both languages. Project translations live in the `bn` field of `backend/data/projects.json`.
+- The **Mail me** buttons use a `mailto:` link to galibmozahid@gmail.com; change it in each page that has it.
+- Your photo for the About page goes in `frontend/img/galib.jpg` (square works best). Until it exists, a placeholder silhouette is shown.

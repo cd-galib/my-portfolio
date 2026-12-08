@@ -3,18 +3,57 @@
     "slug": "phino",
     "title": "Phino",
     "summary": "A Flutter app that shares files between nearby Android phones over Wi-Fi, with no internet connection needed.",
-    "tags": ["Flutter", "Android", "Local networking"],
-    "filters": ["mobile", "network"],
-    "details": ["Discovers devices on the same local network", "Sends files directly between phones", "Built as an open source project"],
-    "link": "https://github.com/with-galib/Phino"
+    "tags": [
+      "Flutter",
+      "Android",
+      "Local networking"
+    ],
+    "filters": [
+      "mobile",
+      "network"
+    ],
+    "details": [
+      "Discovers devices on the same local network",
+      "Sends files directly between phones",
+      "Built as an open source project"
+    ],
+    "link": "https://github.com/with-galib/Phino",
+    "bn": {
+      "title": "Phino",
+      "summary": "Flutter-এ তৈরি একটি অ্যাপ, যা ইন্টারনেট ছাড়াই Wi-Fi-এর মাধ্যমে কাছের Android ফোনগুলোর মধ্যে ফাইল শেয়ার করে।",
+      "details": [
+        "একই লোকাল নেটওয়ার্কের ডিভাইস খুঁজে বের করে",
+        "ফোন থেকে ফোনে সরাসরি ফাইল পাঠায়",
+        "ওপেন সোর্স প্রজেক্ট হিসেবে তৈরি"
+      ]
+    }
   },
   {
     "slug": "telephony-simulation",
     "title": "Telephony simulation platform",
     "summary": "An event-driven simulator for learning how distributed systems behave, modeled on how phone networks route and connect calls.",
-    "tags": ["Event-driven", "Distributed systems", "Simulation"],
-    "filters": ["systems"],
-    "details": ["Models calls as events moving between services", "Lets you test failures and retries safely", "Designed as a hands-on learning tool"],
-    "link": ""
+    "tags": [
+      "Event-driven",
+      "Distributed systems",
+      "Simulation"
+    ],
+    "filters": [
+      "systems"
+    ],
+    "details": [
+      "Models calls as events moving between services",
+      "Lets you test failures and retries safely",
+      "Designed as a hands-on learning tool"
+    ],
+    "link": "",
+    "bn": {
+      "title": "টেলিফোনি সিমুলেশন প্ল্যাটফর্ম",
+      "summary": "ডিস্ট্রিবিউটেড সিস্টেম কীভাবে আচরণ করে তা শেখার জন্য একটি ইভেন্ট-ড্রিভেন সিমুলেটর, যা ফোন নেটওয়ার্কে কল রাউট ও সংযোগের ধরন অনুসরণ করে।",
+      "details": [
+        "কলকে সার্ভিসগুলোর মধ্যে চলমান ইভেন্ট হিসেবে মডেল করে",
+        "নিরাপদে ব্যর্থতা ও রিট্রাই পরীক্ষা করা যায়",
+        "হাতে-কলমে শেখার টুল হিসেবে ডিজাইন করা"
+      ]
+    }
   }
 ]

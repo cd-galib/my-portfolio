@@ -3,41 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Galib Mozahid Basunia · Principal Software Architect</title>
-<meta name="description" content="Galib is a principal software architect and senior backend engineer focused on distributed systems and microservices.">
+<title data-i18n="t.home">Galib Mozahid</title>
+<meta name="description" content="Galib Mozahid, principal software architect and senior backend engineer focused on distributed systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Hind+Siliguri:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <script src="js/theme.js"></script>
 </head>
 <body>
 <header><div class="wrap">
-<a class="logo" href="index.html" aria-label="Galib, home">G<span>alib</span></a>
-<nav aria-label="Main"><a href="work.html">Work</a><a href="skills.html">Skills</a><a href="about.html">About</a><a href="contact.html">Contact</a><button id="theme" aria-label="Switch light or dark theme">◐</button></nav>
+<a class="logo" href="index.html" aria-label="Galib Mozahid, home" data-i18n-aria="logo.aria"><span class="ln wave" data-i18n="logo" data-wave>Galib</span></a>
+<div class="tools">
+<button id="lang" class="langbtn" type="button" aria-label="Switch language to Bangla" data-i18n-aria="lang.aria">EN</button>
+<button id="theme" aria-label="Switch light or dark theme" data-i18n-aria="theme.aria">◐</button>
+</div>
 </div></header>
 <main>
 <div class="wrap">
 <div class="hero">
 <div>
-<h1>I design systems that keep running when parts fail.</h1>
-<p class="lead">I’m Galib, a principal software architect and senior backend engineer working on distributed systems and microservices. I build across the stack, from mobile apps to network-level tools.</p>
-<div class="btns"><a class="btn p" href="work.html">See my work</a><a class="btn" href="contact.html">Get in touch</a></div>
+<h1 data-i18n="h.title">I design systems that keep running when parts fail.</h1>
+<div class="btns"><a class="btn p" href="mailto:galibmozahid@gmail.com?subject=Hello%20Galib" title="galibmozahid@gmail.com" data-i18n="h.mail">Mail me</a></div>
 </div>
 <div class="sim">
-<span class="hint">Tap a node to take it down</span>
-<canvas id="cv" role="img" aria-label="Interactive network of nodes. Tap a node to simulate a failure and watch requests reroute."></canvas>
-<div class="hud"><span>Requests served <b id="served">0</b></span><span>Dropped <b id="dropped">0</b></span><span>Nodes down <b id="down">0</b></span></div>
+<span class="hint" data-i18n="h.hint">Tap a node to take it down</span>
+<canvas id="cv" role="img" aria-label="Interactive network of nodes." data-i18n-aria="h.aria"></canvas>
+<div class="hud"><span><span data-i18n="h.served">Requests served</span> <b id="served">0</b></span><span><span data-i18n="h.dropped">Dropped</span> <b id="dropped">0</b></span><span><span data-i18n="h.down">Nodes down</span> <b id="down">0</b></span></div>
 </div>
 </div>
 <div class="tiles">
-<a class="tile" href="work.html"><h3>Work →</h3><p>Projects I’ve built and shipped.</p></a>
-<a class="tile" href="skills.html"><h3>Skills →</h3><p>What I work with day to day.</p></a>
-<a class="tile" href="about.html"><h3>About →</h3><p>Who I am and how I think.</p></a>
-<a class="tile" href="contact.html"><h3>Contact →</h3><p>Send me a message.</p></a>
+<a class="tile" href="work.html"><h3 data-i18n="n.work">Work →</h3><p data-i18n="n.work.d">Projects I’ve built and shipped.</p></a>
+<a class="tile" href="skills.html"><h3 data-i18n="n.skills">Skills →</h3><p data-i18n="n.skills.d">What I work with day to day.</p></a>
+<a class="tile" href="about.html"><h3 data-i18n="n.about">About →</h3><p data-i18n="n.about.d">Who I am and how I think.</p></a>
+<a class="tile" href="contact.html"><h3 data-i18n="n.contact">Contact →</h3><p data-i18n="n.contact.d">Send me a message.</p></a>
 </div>
 </div>
 </main>
-<footer><div class="wrap">© <span id="yr">2026</span> Galib</div></footer>
-<script src="js/main.js"></script><script src="js/hero.js"></script>
+<footer><div class="wrap">© <span id="yr">2026</span> <span data-i18n="name">Galib Mozahid</span></div></footer>
+<script src="js/i18n.js"></script><script src="js/main.js"></script><script src="js/nav.js"></script><script src="js/hero.js"></script>
 </body>
 </html>

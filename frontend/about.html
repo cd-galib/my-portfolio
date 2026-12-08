@@ -3,33 +3,52 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>About · Galib</title>
-<meta name="description" content="About Galib, principal software architect based in Bangladesh.">
+<title data-i18n="t.about">Galib Mozahid</title>
+<meta name="description" content="About Galib Mozahid, principal software architect based in Bangladesh.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Hind+Siliguri:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <script src="js/theme.js"></script>
 </head>
 <body>
 <header><div class="wrap">
-<a class="logo" href="index.html" aria-label="Galib, home">G<span>alib</span></a>
-<nav aria-label="Main"><a href="work.html">Work</a><a href="skills.html">Skills</a><a href="about.html" aria-current="page">About</a><a href="contact.html">Contact</a><button id="theme" aria-label="Switch light or dark theme">◐</button></nav>
+<a class="logo" href="index.html" aria-label="Galib Mozahid, home" data-i18n-aria="logo.aria"><span class="ln wave" data-i18n="logo" data-wave>Galib</span></a>
+<div class="tools">
+<nav class="links" aria-label="Main menu" data-i18n-aria="nav.aria"><a href="work.html" data-i18n="nav.work">Work</a><a href="skills.html" data-i18n="nav.skills">Skills</a><a href="about.html" aria-current="page" data-i18n="nav.about">About</a><a href="contact.html" data-i18n="nav.contact">Contact</a></nav>
+<button id="lang" class="langbtn" type="button" aria-label="Switch language to Bangla" data-i18n-aria="lang.aria">EN</button>
+<button id="theme" aria-label="Switch light or dark theme" data-i18n-aria="theme.aria">◐</button>
+</div>
 </div></header>
 <main>
 <div class="wrap page about">
 <div>
-<h1 class="ph">About</h1>
-<p>I’m a principal software architect based in Bangladesh. I like problems where the design decides whether the system survives real traffic, bad networks and partial outages.</p>
-<p>I also build practical tools of my own, that helps people in day to day life, from file sharing apps to simulators, because the best way to understand a system is to build one.</p>
+<h1 class="ph" data-i18n="a.title">About</h1>
+<p data-i18n="a.p1">I’m Galib Mozahid Basunia.</p>
+<h2 class="sh" data-i18n="a.res">Academic Results</h2>
+<dl class="rows">
+<div><dt data-i18n="a.psc">PSC</dt><dd data-i18n="a.psc.v">GPA 5.00 / 5.00</dd></div>
+<div><dt data-i18n="a.jsc">JSC</dt><dd data-i18n="a.jsc.v">GPA 5.00 / 5.00</dd></div>
+<div><dt data-i18n="a.ssc">SSC</dt><dd data-i18n="a.ssc.v">GPA 5.00 / 5.00</dd></div>
+<div><dt data-i18n="a.hsc">HSC</dt><dd data-i18n="a.hsc.v">GPA 4.42 / 5.00</dd></div>
+<div><dt data-i18n="a.bsc">B.Sc in Software Engineering</dt><dd data-i18n="a.bsc.v">2nd year running</dd></div>
+</dl>
+<h2 class="sh" data-i18n="a.fam">Family Introduction</h2>
+<dl class="rows">
+<div><dt data-i18n="a.father">Father</dt><dd data-i18n="a.father.v">MD Mozahidur Rahman Basunia</dd></div>
+<div><dt data-i18n="a.mother">Mother</dt><dd data-i18n="a.mother.v">MST Rezwana Khatun</dd></div>
+</dl>
+<p data-i18n="a.p2">I’m a principal software architect.</p>
+<figure class="photo"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="36" r="16"/><path d="M16 94c0-19 15-32 34-32s34 13 34 32z"/></svg><img src="img/galib.jpg" alt="Galib Mozahid" width="480" height="480" decoding="async"></figure>
 </div>
 <ul class="facts">
-<li><span>Role</span>Principal Software Architect</li>
-<li><span>Focus</span>Distributed systems</li>
-<li><span>Location</span>Daffodil Smart City, Ashulia, Savar, Dhaka, Bangladesh</li>
+<li><span data-i18n="a.role">Role</span><strong class="fv" data-i18n="a.role.v">Role</strong></li>
+<li><span data-i18n="a.focus">Focus</span><strong class="fv" data-i18n="a.focus.v">Focus</strong></li>
+<li><span data-i18n="a.loc">Location</span><strong class="fv" data-i18n="a.loc.v">Location</strong></li>
+<li><span data-i18n="a.perm">Permanent</span><strong class="fv" data-i18n="a.perm.v">Permanent</strong></li>
 </ul>
 </div>
 </main>
-<footer><div class="wrap">© <span id="yr">2026</span> Galib</div></footer>
-<script src="js/main.js"></script>
+<footer><div class="wrap">© <span id="yr">2026</span> <span data-i18n="name">Galib Mozahid</span></div></footer>
+<script src="js/i18n.js"></script><script src="js/main.js"></script><script src="js/nav.js"></script><script src="js/about.js"></script>
 </body>
 </html>
