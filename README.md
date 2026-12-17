@@ -1,4 +1,4 @@
-# Galib's portfolio
+# My portfolio
 
 An interactive, responsive portfolio with a small Node.js backend.
 
