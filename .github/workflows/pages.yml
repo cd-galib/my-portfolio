@@ -11,6 +11,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+        id: pages
+      - name: Point the 404 page at the site's base path
+        run: sed -i 's|<base href="/">|<base href="${{ steps.pages.outputs.base_path }}/">|' frontend/404.html
       - uses: actions/upload-pages-artifact@v3
         with: { path: frontend }
       - id: d

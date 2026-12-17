@@ -1,4 +1,4 @@
-# My Portfolio
+# Galib's portfolio
 
 An interactive, responsive portfolio with a small Node.js backend.
 
@@ -47,7 +47,7 @@ git push -u origin main
 2. Deploy the backend as in option A.
 3. Put the backend URL in `frontend/config.js` (`API_BASE`) and set `ALLOWED_ORIGINS` on the backend to your Pages origin, for example `https://cd-galib.github.io`.
 
-Without a backend the page still works; only the contact form needs it.
+Without a backend the site still works, but the contact form shows an error asking visitors to email instead.
 
 ## Notes
 
@@ -56,4 +56,5 @@ Without a backend the page still works; only the contact form needs it.
 - The home page has no menu: its tiles open the other pages, which show the menu at the top right. To add a page, copy an existing one, add a tile on `index.html` and a link in the `nav.links` of every inner page.
 - Text is translated in `frontend/js/i18n.js` (English and Bangla). Give new text a `data-i18n="key"` and add the key for both languages. Project translations live in the `bn` field of `backend/data/projects.json`.
 - The **Mail me** buttons use a `mailto:` link to galibmozahid@gmail.com; change it in each page that has it.
-- Your photo for the About page goes in `frontend/img/galib.jpg` (square works best). Until it exists, a placeholder silhouette is shown.
+- `frontend/404.html` is served for unknown addresses. The Pages workflow sets its base path.
+- The footer year is fixed at 2027; update it in every page when needed.

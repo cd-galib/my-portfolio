@@ -51,4 +51,7 @@ test('serves separate pages with clean URLs', async (t) => {
     assert.equal(r.status, 200, p);
     assert.match(r.headers.get('content-type'), /html/);
   }
+  const missing = await fetch(base + '/no/such/page');
+  assert.equal(missing.status, 404);
+  assert.match(await missing.text(), /Page not found/);
 });
