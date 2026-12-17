@@ -1,4 +1,4 @@
-# My portfolio
+# Galib's portfolio
 
 An interactive, responsive portfolio with a small Node.js backend.
 
@@ -56,5 +56,6 @@ Without a backend the site still works, but the contact form shows an error aski
 - The home page has no menu: its tiles open the other pages, which show the menu at the top right. To add a page, copy an existing one, add a tile on `index.html` and a link in the `nav.links` of every inner page.
 - Text is translated in `frontend/js/i18n.js` (English and Bangla). Give new text a `data-i18n="key"` and add the key for both languages. Project translations live in the `bn` field of `backend/data/projects.json`.
 - The **Mail me** buttons use a `mailto:` link to galibmozahid@gmail.com; change it in each page that has it.
+- The About page photo is `frontend/img/galib.jpg`.
 - `frontend/404.html` is served for unknown addresses. The Pages workflow sets its base path.
 - The footer year is fixed at 2027; update it in every page when needed.
